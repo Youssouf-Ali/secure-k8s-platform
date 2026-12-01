@@ -1,5 +1,7 @@
 # secure-k8s-platform
 
+![CI](https://github.com/Youssouf-Ali/secure-k8s-platform/actions/workflows/ci.yml/badge.svg)
+
 Plateforme DevOps construite pas à pas, avec des contrôles de sécurité intégrés dès le début :
 infrastructure as code (Terraform), pipeline CI/CD avec scans de sécurité, puis déploiement sur Kubernetes.
 
