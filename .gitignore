@@ -15,3 +15,7 @@ id_rsa*
 
 # Divers
 .DS_Store
+
+# kubeconfig
+kubeconfig*
+*.kubeconfig
