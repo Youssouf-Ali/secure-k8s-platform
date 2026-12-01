@@ -19,3 +19,7 @@ id_rsa*
 # kubeconfig
 kubeconfig*
 *.kubeconfig
+
+# python
+.venv/
+__pycache__/
